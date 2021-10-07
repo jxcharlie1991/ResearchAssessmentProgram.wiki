@@ -5,3 +5,7 @@ I have uploaded the sql document, if you want to run this software on your perso
 
 ## Application Introduction Video
 
+[![](https://i.ytimg.com/an_webp/PZO3OREyG2k/mqdefault_6s.webp?du=3000&sqp=COeo-ooG&rs=AOn4CLB2Pil13fwVnegrTUMPiBi8UMGF8w)](https://youtu.be/PZO3OREyG2k)
+
+[Click for the whole video](https://youtu.be/PZO3OREyG2k)
+
