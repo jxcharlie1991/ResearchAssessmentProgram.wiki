@@ -1,21 +1,13 @@
 ## Application Overview
-This project is a database-backed desktop application with a Windows Presentation Foundation (WPF) graphical front end, and the software is implemented in C#. It has implemented most of the functions of a real Research Assessment Program.
-
-I have uploaded the sql document, if you want to run this software on your personal device, you need to change the database setting to your xampp's setting.
+The University of Tasmania requires the Windows Research Assessment Program (RAP). This desktop application will be used by administrative staff in the Office of Research Services to monitor and assess the research performance of staff and research students at the University using publically available information about their employment and publication outputs. The information to be presented includes, but is not limited to, a staff member’s position, past job titles, primary campus, students they are supervising and publications they have authored, as well as derived information about their performance relative to benchmarks for their level of employment. Similar information is presented about research students, although their performance is measured differently. The information, which includes both textual data and staff photos, is to be presented via a Windows 10 desktop application.
 
 ### [See Code](https://github.com/jxcharlie1991/ResearchAssessmentProgram)
 
 ## Application Introduction Video
 
-[![](https://i.ytimg.com/an_webp/PZO3OREyG2k/mqdefault_6s.webp?du=3000&sqp=COeo-ooG&rs=AOn4CLB2Pil13fwVnegrTUMPiBi8UMGF8w)](https://youtu.be/PZO3OREyG2k)
+[![](https://github.com/jxcharlie1991/ResearchAssessmentProgram/blob/main/Attachment/Thumbnail.png)](https://youtu.be/PZO3OREyG2k)
 
-[Click for the whole video](https://youtu.be/PZO3OREyG2k)
-
-## SQL data
-[SQL data](https://github.com/jxcharlie1991/ResearchAssessmentProgram/blob/main/localhost.sql)
-
-## Project Description
-The University of Tasmania requires the Windows Research Assessment Program (RAP). This desktop application will be used by administrative staff in the Office of Research Services to monitor and assess the research performance of staff and research students at the University using publically available information about their employment and publication outputs. The information to be presented includes, but is not limited to, a staff member’s position, past job titles, primary campus, students they are supervising and publications they have authored, as well as derived information about their performance relative to benchmarks for their level of employment. Similar information is presented about research students, although their performance is measured differently. The information, which includes both textual data and staff photos, is to be presented via a Windows 10 desktop application.
+### [Click for the whole video](https://youtu.be/PZO3OREyG2k)
 
 ## Existing Systems
 Currently some of this information is available via the University’s Web Access Research Portal 
